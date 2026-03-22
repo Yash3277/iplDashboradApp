@@ -1,0 +1,100 @@
+/* Write your CSS here */
+.team-match-card {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  background-color: #1e293b;
+  border-radius: 10px;
+  color: white;
+  font-family: 'Bree Serif';
+}
+.first-container {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px;
+  padding-top: 20px;
+  padding-bottom: 20px;
+}
+.line-breaker {
+  width: 100%;
+  color: #4f5db0;
+  height: 2px;
+}
+.container-1 {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  font-weight: 500;
+}
+.team-logo {
+  height: 100px;
+  width: 100px;
+}
+.container-3 {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 15px;
+  padding-bottom: 25px;
+  font-weight: 500;
+}
+.card-heading {
+  font-size: 21px;
+  margin: 1px;
+}
+.card-date {
+  font-size: 19px;
+}
+.card-para {
+  font-size: 13px;
+}
+.container-3-headings {
+  font-size: 16px;
+  margin-bottom: 0;
+}
+.container-3-para {
+  font-size: 14px;
+  margin-bottom: 0;
+}
+
+@media (min-width: 768px) {
+  .team-match-card {
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 30px;
+  }
+  .team-logo {
+    height: 150px;
+    width: 150px;
+  }
+  .line-breaker {
+    display: none;
+  }
+  .first-container {
+    width: 66%;
+    justify-content: space-around;
+  }
+  .container-1 {
+    width: 50%;
+  }
+  .container-3 {
+    width: 33%;
+    text-align: right;
+    justify-content: flex-end;
+  }
+  .container-3-headings {
+    text-align: right;
+    width: 100%;
+  }
+  .container-3-para {
+    text-align: right;
+    width: 100%;
+  }
+}

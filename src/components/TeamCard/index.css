@@ -1,0 +1,62 @@
+/* Write your CSS here */
+.link-item {
+  text-decoration: none;
+  width: 45%;
+  margin: 5px;
+}
+.each-item-card {
+  list-style-type: none;
+  background-color: #ffffff33;
+  border: 2px solid #ffffff;
+  border-radius: 10px;
+  width: 100%;
+  padding: 5px;
+  height: 95px;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+}
+.team-image {
+  height: 50px;
+  width: 50px;
+  margin-right: 10px;
+}
+.team-name {
+  color: #ffffff;
+  text-align: center;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+@media (min-width: 576px) {
+  .link-item {
+    margin: 10px;
+    width: 42%;
+  }
+  .team-image {
+    height: 65px;
+    width: 65px;
+  }
+  .team-name {
+    font-size: 16px;
+  }
+}
+@media (min-width: 768px) {
+  .link-item {
+    margin: 10px;
+    width: 42%;
+  }
+  .each-item-card {
+    height: 120px;
+    padding: 10px;
+    border-radius: 18px;
+  }
+  .team-image {
+    height: 75px;
+    width: 75px;
+    margin-right: 15px;
+  }
+  .team-name {
+    font-size: 23px;
+  }
+}
